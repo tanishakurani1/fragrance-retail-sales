@@ -1,6 +1,6 @@
 # Fragrance Retail Sales Analysis
 
-Working at Bisou Mémoire got me interested in how fragrance demand changes from month to month. I built this Python project to see how sales data could help a retailer decide which products to restock first.
+At Bisou Mémoire, I adjust my fragrance recommendations based on the season and what customers are looking for. That made me curious about how buying patterns change from month to month, so I built a Python project using simulated sales data to explore which fragrances a retailer might prioritize for restocking.
 
 ## What I analyzed
 
