@@ -4,7 +4,7 @@ Working at Bisou Mémoire got me interested in how fragrance demand changes from
 
 ## What I analyzed
 
-I used a simulated fragrance sales dataset covering September through November. In a Jupyter Notebook, I used pandas to correct a missing price, remove duplicate rows, and group sales by fragrance and month. I compared units sold and revenue by product and created a bar chart to visualize monthly revenue.
+I used a simulated fragrance sales dataset covering September through November. In Google Colab, I used pandas to correct a missing price, remove duplicate rows, and group sales by fragrance and month. I compared units sold and revenue by product and created a bar chart to visualize monthly revenue.
 
 ## Key findings
 
@@ -14,6 +14,6 @@ I used a simulated fragrance sales dataset covering September through November. 
 
 ## Tools and files
 
-- **Tools:** Python, pandas, and Jupyter Notebook
+- **Tools:** Python, pandas, and Google Colab
 - **Notebook (`.ipynb`):** Contains the data cleaning, analysis, and chart.
 - **`fragrance_sales.csv`:** Contains the simulated sales data used in the analysis.
